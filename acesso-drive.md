@@ -1,1 +1,1 @@
-https://acesse.one/7x0JtcU
+https://l1nk.dev/7x0JtcU
